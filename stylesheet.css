@@ -102,6 +102,100 @@ h2 {
   font-weight: 700;
 }
 
+.papers-heading {
+  display: grid;
+  row-gap: .25em;
+}
+
+.papers-heading p {
+  margin: 0;
+}
+
+#paper-filters:not([hidden]) {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 .25em;
+  color: #626761;
+}
+
+#paper-filters button {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: .35em .1em;
+  font: inherit;
+  cursor: pointer;
+}
+
+#paper-filters [aria-pressed="true"],
+#paper-filters button:hover {
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+
+#paper-filters [aria-pressed="true"] {
+  font-weight: bold;
+}
+
+#paper-filters button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 1px;
+}
+
+.paper-topics {
+  margin-inline-start: .3em;
+  font-size: 12px;
+  color: #626761;
+  white-space: nowrap;
+}
+
+.topic-physics {
+  color: #694899;
+}
+
+.topic-rl {
+  color: #17704e;
+}
+
+.topic-agency {
+  color: #a13d5b;
+}
+
+.topic-science {
+  color: #346884;
+}
+
+.spotlight {
+  margin-inline-start: .3em;
+  color: #886e00;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.spotlight span {
+  color: #d6a800;
+}
+
+.talks {
+  margin: 0;
+}
+
+.talks dt {
+  margin-top: 1em;
+  font-weight: bold;
+}
+
+.talks dd {
+  margin: .25em 0 0;
+  line-height: 1.4;
+}
+
+.talks time {
+  white-space: nowrap;
+}
+
 .name {
   padding-top: 20px;
   margin: 0;

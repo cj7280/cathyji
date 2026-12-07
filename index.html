@@ -65,8 +65,21 @@
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <tr>
               <td style="padding:16px;width:100%;vertical-align:middle">
-                <h2>Papers</h2>
-                <p>* denotes equal contribution.</p>
+                <div class="papers-heading">
+                  <h2>Papers</h2>
+                  <p>* denotes equal contribution.</p>
+                  <div id="paper-filters" role="group" aria-label="Filter papers by topic" hidden>
+                    <button type="button" value="all" aria-pressed="true">All</button>
+                    <span aria-hidden="true">/</span>
+                    <button type="button" value="agency" class="topic-agency" aria-pressed="false">agency</button>
+                    <span aria-hidden="true">/</span>
+                    <button type="button" value="rl" class="topic-rl" aria-pressed="false">RL</button>
+                    <span aria-hidden="true">/</span>
+                    <button type="button" value="physics" class="topic-physics" aria-pressed="false">physics</button>
+                    <span aria-hidden="true">/</span>
+                    <button type="button" value="science" class="topic-science" aria-pressed="false">AI for science</button>
+                  </div>
+                </div>
               </td>
             </tr>
           </tbody></table>
@@ -81,6 +94,7 @@
                 <a href="https://empowerment-geometry.github.io/scaling-empowerment/">
                   <span class="papertitle">Scaling Empowered Agents</span>
                 </a>
+                <span class="paper-topics">[<span class="topic-agency">agency</span>, <span class="topic-rl">RL</span>]</span>
                 <br>
                 <strong>Catherine Ji</strong>,
                 Vivek Myers,
@@ -107,6 +121,7 @@
                 <a href="https://empowerment-geometry.github.io/">
                   <span class="papertitle">The Geometry of Empowerment</span>
                 </a>
+                <span class="paper-topics">[<span class="topic-agency">agency</span>, <span class="topic-rl">RL</span>]</span>
                 <br>
                 <strong>Catherine Ji*</strong>,
                 Vivek Myers*,
@@ -133,6 +148,7 @@
                 <a href="https://ishirgarg.github.io/offline-empowerment-web/">
                   <span class="papertitle">Measuring Empowerment from Offline Data for Intrinsically Motivated Exploration</span>
                 </a>
+                <span class="paper-topics">[<span class="topic-agency">agency</span>, <span class="topic-rl">RL</span>]</span>
                 <br>
                 Ishir Garg,
                 Vivek Myers,
@@ -159,6 +175,7 @@
                 <a href="https://arxiv.org/abs/2609.15897">
                   <span class="papertitle"><em>Review</em>: Bridging Control, Inference, Transport, and Thermodynamics: From Theory to Applications in Learning</span>
                 </a>
+                <span class="paper-topics">[<span class="topic-physics">physics</span>, <span class="topic-rl">RL</span>]</span>
                 <br>
                 Emmy Blumenthal,
                 Nikolas Claussen,
@@ -183,6 +200,7 @@
                 <a href="https://doi.org/10.1103/1ncx-6cxk">
                   <span class="papertitle">Identifying Nonequilibrium Degrees of Freedom in High-Dimensional Stochastic Systems</span>
                 </a>
+                <span class="paper-topics">[<span class="topic-physics">physics</span>, <span class="topic-science">AI for science</span>]</span>
                 <br>
                 <strong>Catherine Ji*</strong>,
                 Ravin Raj*,
@@ -207,6 +225,7 @@
                 <a href="https://arxiv.org/abs/2603.02008">
                   <span class="papertitle">Discovering Diverse Behaviors via Temporal Contrastive Learning</span>
                 </a>
+                <span class="paper-topics">[<span class="topic-rl">RL</span>]</span>
                 <br>
                 Faisal Mohamed,
                 <strong>Catherine Ji</strong>,
@@ -229,6 +248,7 @@
                 <a href="https://chirayu-n.github.io/gcmarl">
                   <span class="papertitle">Self-Supervised Goal-Reaching Results in Multi-Agent Cooperation and Exploration</span>
                 </a>
+                <span class="paper-topics">[<span class="topic-rl">RL</span>]</span>
                 <br>
                 Chirayu Nimonkar,
                 Shlok Shah,
@@ -253,6 +273,7 @@
                 <a href="https://arxiv.org/abs/2510.24053">
                   <span class="papertitle">Low-N Protein Activity Optimization with FolDE</span>
                 </a>
+                <span class="paper-topics">[<span class="topic-science">AI for science</span>]</span>
                 <br>
                 Jacob B. Roberts,
                 <strong>Catherine R. Ji</strong>,
@@ -287,6 +308,7 @@
                 <a href="https://rajghugare19.github.io/builderbench">
                   <span class="papertitle">BuilderBench: The Building Blocks of Intelligent Agents</span>
                 </a>
+                <span class="paper-topics">[<span class="topic-rl">RL</span>]</span>
                 <br>
                 Raj Ghugare,
                 Roger Creus Castanyer,
@@ -296,7 +318,8 @@
                 Karthik Narasimhan,
                 Benjamin Eysenbach
                 <br>
-                <span class="venue"><em>RLBrew Workshop</em>, 2025</span>
+                <span class="venue" data-month="8"><em>RLBRew Workshop at RLC</em>, 2026</span>
+                <strong class="spotlight"><span aria-hidden="true">★</span> spotlight</strong>
                 <br>
                 <a href="https://rajghugare19.github.io/builderbench">blog post</a>
                 /
@@ -314,6 +337,7 @@
                 <a href="https://horizon-generalization.github.io/">
                   <span class="papertitle">Horizon Generalization in Reinforcement Learning</span>
                 </a>
+                <span class="paper-topics">[<span class="topic-rl">RL</span>]</span>
                 <br>
                 Vivek Myers*,
                 <strong>Catherine Ji*</strong>,
@@ -335,18 +359,18 @@
             <tr>
               <td style="padding:16px;width:100%;vertical-align:middle">
                 <h2>Talks</h2>
-                <p>
-                  <a href="https://icml.cc/virtual/2026/78359">
-                    <span class="papertitle">The Geometry of Empowerment</span>
-                  </a>
-                  <br>
-                  Invited talk (with Benjamin Eysenbach), <em>RLxF: RL from World Feedback</em> workshop, ICML 2026
-                </p>
-                <p>
-                  <span class="papertitle">Horizon Generalization in Reinforcement Learning</span>
-                  <br>
-                  Invited talk, Cohere reinforcement learning reading group, 2025
-                </p>
+                <dl class="talks">
+                  <dt>Why Should Agents Maximize Empowerment? From Theory to Applications</dt>
+                  <dd><span>UC San Diego, Safe Autonomous Systems Lab (virtual)</span>, <time datetime="2026-12-02">Dec 2026</time></dd>
+                  <dd><span>University of Washington, Computational Minds and Machines Lab, Seattle</span>, <time datetime="2026-11-16">Nov 2026</time></dd>
+                  <dd><span>UC Berkeley, Kanazawa AI Research (KAIR) Lab (virtual)</span>, <time datetime="2026-10">Oct 2026</time></dd>
+
+                  <dt><a href="https://slideslive.com/39083834/the-geometry-of-empowerment">The Geometry of Empowerment</a></dt>
+                  <dd><span>Invited talk with Benjamin Eysenbach, <a href="https://icml.cc/virtual/2026/78359">ICML RLxF: RL from World Feedback Workshop</a>, Seoul</span>, <time datetime="2026-07">Jul 2026</time></dd>
+
+                  <dt>Horizon Generalization in Reinforcement Learning</dt>
+                  <dd><span>Invited talk, Cohere Labs RL Reading Group (virtual)</span>, <time datetime="2025-07">Jul 2025</time></dd>
+                </dl>
               </td>
             </tr>
           </tbody></table>
@@ -388,16 +412,38 @@
       };
       const rows = [...papers.querySelectorAll(':scope > tr')].filter(row => row.querySelector('.venue'));
       rows.sort((a, b) => yearOf(b) - yearOf(a) || monthOf(b) - monthOf(a));
+      const yearHeadings = new Map();
       let year = null;
       for (const row of rows) {
         if (yearOf(row) !== year) {
           year = yearOf(row);
           const heading = document.createElement('tr');
           heading.innerHTML = `<td colspan="2" style="padding:8px 16px 0px 16px"><h3 style="margin:0;font-weight:normal;font-size:18px;color:#555">${year}</h3></td>`;
+          yearHeadings.set(year, heading);
           papers.appendChild(heading);
         }
         papers.appendChild(row);
       }
+
+      const filters = document.getElementById('paper-filters');
+      const buttons = filters.querySelectorAll('button');
+      for (const button of buttons) {
+        button.addEventListener('click', () => {
+          const visibleYears = new Set();
+          for (const row of rows) {
+            const matches = button.value === 'all' || row.querySelector('.paper-topics .topic-' + button.value);
+            row.hidden = !matches;
+            if (matches) visibleYears.add(yearOf(row));
+          }
+          for (const [year, heading] of yearHeadings) {
+            heading.hidden = !visibleYears.has(year);
+          }
+          for (const option of buttons) {
+            option.setAttribute('aria-pressed', String(option === button));
+          }
+        });
+      }
+      filters.hidden = false;
     </script>
   </body>
 </html>
